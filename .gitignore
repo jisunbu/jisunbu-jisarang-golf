@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# PyInstaller build artifacts
+dist/
+build/
+*.spec
+
+# EXE-only files (not needed for web)
+launcher.py
+build.py
+build.bat
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
